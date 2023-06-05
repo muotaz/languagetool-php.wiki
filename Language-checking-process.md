@@ -1,5 +1,3 @@
-# Language checking process
-
 This is what LanguageTool does when it analyzes a text for errors:
 
  - The text is split into sentences
